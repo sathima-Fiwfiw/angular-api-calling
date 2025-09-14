@@ -1,9 +1,10 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
+import { CallApi } from "./pages/call-api/call-api";
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [RouterOutlet, CallApi],
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })
